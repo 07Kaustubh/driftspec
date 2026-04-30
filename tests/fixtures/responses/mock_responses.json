@@ -1,0 +1,70 @@
+{
+  "get_pet_200": {
+    "id": 1,
+    "name": "doggie",
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "photoUrls": ["https://example.com/photo.jpg"],
+    "tags": [{"id": 1, "name": "friendly"}],
+    "status": "available",
+    "created_at": "2024-01-15T10:30:00Z",
+    "price": 29.99
+  },
+  "get_pet_404": {
+    "code": 404,
+    "type": "error",
+    "message": "Pet not found"
+  },
+  "list_pets_200": [
+    {
+      "id": 1,
+      "name": "doggie",
+      "category": {"id": 1, "name": "Dogs"},
+      "photoUrls": ["https://example.com/photo1.jpg"],
+      "tags": [{"id": 1, "name": "friendly"}],
+      "status": "available",
+      "created_at": "2024-01-15T10:30:00Z",
+      "price": 29.99
+    },
+    {
+      "id": 2,
+      "name": "kitty",
+      "category": {"id": 2, "name": "Cats"},
+      "photoUrls": ["https://example.com/photo2.jpg"],
+      "tags": [{"id": 2, "name": "playful"}],
+      "status": "pending",
+      "created_at": "2024-02-20T14:00:00Z",
+      "price": 49.99
+    }
+  ],
+  "create_pet_200": {
+    "id": 10,
+    "name": "fluffy",
+    "category": {"id": 1, "name": "Dogs"},
+    "photoUrls": ["https://example.com/fluffy.jpg"],
+    "tags": [],
+    "status": "available",
+    "created_at": "2024-03-01T09:00:00Z",
+    "price": 39.99
+  },
+  "inventory_200": {
+    "available": 7,
+    "pending": 3,
+    "sold": 12
+  },
+  "vaccinations_200": [
+    {
+      "id": 1,
+      "pet_id": 1,
+      "vaccine": "Rabies",
+      "date": "2024-01-10",
+      "veterinarian": "Dr. Smith"
+    }
+  ],
+  "headers": {
+    "X-Request-Id": "req-abc-123-def-456",
+    "Content-Type": "application/json"
+  }
+}
